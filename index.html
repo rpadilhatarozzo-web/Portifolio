@@ -1,87 +1,102 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
-    <title>Meu Currículo</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Ryan Padilha Tarozzo — Portfólio</title>
+        <script src="js/main.js" defer></script>
 </head>
 <body>
-<div class="container">
-    <div class="ladoesquerdo">
-        <img src="assets/img/icons/fundo branco.jpeg" alt="Foto de Ryan Padilha Tarozzo">
-        <h1>Ryan Padilha Tarozzo</h1>
-        <nav>
-            <ul>
-                <li><a href="#sobre-mim">Sobre Mim</a></li>
-                <li><a href="#tech-stack">Tech Stack</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#experiencia">Experiencia</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
-         <aside class="ladoesquerdo">
-                <h2>Experiência</h2>
-              <div>
-                    <h3>Desenvolvedor Web - Empresa </h3>
-                    <p>Atuei como desenvolvedor web na Empresa , onde fui responsável por criar e manter sites e aplicações web, garantindo a melhor experiência para os usuários.</p>
-              </div>
+    <div class="container">
+        <aside class="sidebar" aria-label="Perfil">
+            <img class="profile" src="assets/img/icons/perfil.png" alt="Foto de Ryan Padilha Tarozzo">
+            <h1 class="name">Ryan Padilha Tarozzo</h1>
+            <p class="role">Desenvolvedor Web</p>
 
-            </aside>
-        <aside class="ladoesquerdo">
-                <h2>Contato</h2>
-                <p>Email: ryantarozzo@gmail.com</p>
-                <p>Telefone:+55(16)99999-9999</p>
-                <p>GitHub:</p>
-        
-        </aside>
+            <nav class="main-nav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#sobre-mim">Sobre</a></li>
+                    <li><a href="#tech-stack">Tech Stack</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#experiencia">Experiência</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
 
-
-    </div>
-    <main>
-    <div class="ladodireito">
-        <section id="sobre-mim">
-                <h2>Sobre Mim</h2>
-                <p>Sou um desenvolvedor apaixonado por tecnologia e inovação. Com experiência em diversas linguagens de programação e frameworks, estou sempre buscando aprender e me aprimorar para criar soluções eficientes e impactantes. Tenho um forte interesse em desenvolvimento web, inteligência artificial e automação, e estou comprometido em contribuir para projetos que façam a diferença.</p>
-
-        </section>
-        <section id="tech-stack">
-                <h2>Tech Stack</h2>
-            <div class="grid-card">
-                <div>
-                    <h3>HTML</h3>
-                    <p>Experiência sólida em HTML para criar estruturas de páginas web semânticas e acessíveis.</p>
-                    <img src="assets/img/icons/919827.png" alt="HTML Icon">
-                </div>
-                <div>
-                    <h3>CSS</h3>
-                    <p>Habilidade em CSS para estilizar páginas web, criar layouts responsivos e garantir uma ótima experiência do usuário.</p>
-                    <img src="assets/img/icons/css.png" alt="CSS Icon">
-
-                </div>
-
-                <div>
-                    <h3>JavaScript</h3>
-                    <p>Conhecimento avançado em JavaScript para desenvolver funcionalidades interativas e dinâmicas em aplicações web.</p>
-                    <img src="assets/img/icons/javascript.jpg" alt="JavaScript Icon">
-
-                </div>
+            <div class="contact">
+                <h3>Contato</h3>
+                <p>Email: <span class="hyperlink_c"><a href="mailto:ryantarozzo@gmail.com">
+                    <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+                    <span>ryantarozzo@gmail.com</span>
+                </a></span></p>
+                <p>Telefone: <span class="hyperlink_c"><a href="tel:+5516999999999">
+                    <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.2 18.8 19.5 19.5 0 0 1 5.2 12.8 19.79 19.79 0 0 1 2 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.83.34 1.63.63 2.39a2 2 0 0 1-.45 2.11L8.09 10.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.76.29 1.56.51 2.39.63A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>+55 (16) 99999-9999</span>
+                </a></span></p>
+                <p>GitHub: <span class="hyperlink_c"><a href="https://github.com/rpadilhatarozzo-web" target="_blank" rel="noopener noreferrer">
+                    <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    <span>#rpadilhatarozzo-web</span>
+                </a></span></p>
             </div>
 
-        </section>
-        <section id="projetos">
-                <h2>Projetos</h2>
-                <div>
-                    <h3>Projeto 1: Portfólio Pessoal</h3>
-                    <p>Desenvolvi um portfólio pessoal utilizando HTML, CSS e JavaScript para apresentar meus projetos e habilidades de forma profissional e atraente.</p>
-                    <a href=""></a>
-                </div>
+            <div class="sidebar-experience">
+                <h3>Última experiência</h3>
+                <p><strong>Desenvolvedor Web</strong> — Empresa</p>
+                <p>Criação e manutenção de sites e aplicações web.</p>
+            </div>
+        </aside>
 
-        </section>
-       
+        <main class="content">
+            <section id="sobre-mim" class="card">
+                <h2>Sobre Mim</h2>
+                <p>Sou um desenvolvedor apaixonado por tecnologia e inovação. Com experiência em HTML, CSS e JavaScript, busco criar interfaces limpas, acessíveis e performáticas. Tenho interesse em desenvolvimento web, automação e inteligência artificial.</p>
+            </section>
+
+            <section id="tech-stack" class="card">
+                <h2>Tech Stack</h2>
+                <div class="grid-card">
+                    <div class="skill">
+                        <img src="assets/img/icons/919827.png" alt="Ícone HTML">
+                        <h3>HTML</h3>
+                        <p>HTML semântico e acessível.</p>
+                    </div>
+                    <div class="skill">
+                        <img src="assets/img/icons/css.png" alt="Ícone CSS">
+                        <h3>CSS</h3>
+                        <p>Layouts responsivos e design moderno.</p>
+                    </div>
+                    <div class="skill">
+                        <img src="assets/img/icons/javascript.jpg" alt="Ícone JavaScript">
+                        <h3>JavaScript</h3>
+                        <p>Interatividade, DOM e lógica de aplicações.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projetos" class="card">
+                <h2>Projetos</h2>
+                <div class="projects grid-card">
+                    <article class="project-card">
+                        <h3>Portfólio Pessoal</h3>
+                        <p>Site pessoal para apresentar projetos e contatos.</p>
+                        <a class="btn" href="#" target="_blank" rel="noopener">Ver projeto</a>
+                    </article>
+                </div>
+            </section>
+
+            <section id="experiencia" class="card">
+                <h2>Experiência</h2>
+                <div>
+                    <h3>Desenvolvedor Web — Empresa</h3>
+                    <p>Responsável por implementação front-end e manutenção de aplicações.</p>
+                </div>
+            </section>
+
+        </main>
     </div>
- </main>
-</div>
-</body>
+
+    <script src="js/main.js" defer></script>
+    </body>
 </html>
